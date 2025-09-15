@@ -1,0 +1,6 @@
+langchain 
+qdrant-client 
+pandas
+langchain-huggingface
+langchain-community
+sentence-transformers
