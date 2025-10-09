@@ -1,0 +1,932 @@
+2025-10-09 11:40:30,803 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 11:40:30,803 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 11:40:35,435 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 11:40:35,435 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 11:40:36,231 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 11:40:36,678 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 11:40:36,695 | INFO | document_loader | Qdrant collection created successfully.
+2025-10-09 11:40:36,949 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 11:40:36,997 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(1950-1987).csv
+2025-10-09 11:40:48,677 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(1987-2008).csv
+2025-10-09 11:41:03,023 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(2009-2011).csv
+2025-10-09 11:41:05,737 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(2012-2025).csv
+2025-10-09 11:41:19,185 | INFO | utilities | Total documents created: 58176
+2025-10-09 11:41:19,287 | INFO | document_loader | Total documents to add: 58176
+2025-10-09 11:41:26,903 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:41:30,111 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:41:35,237 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:41:39,353 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:41:49,033 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:41:57,834 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:02,765 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:05,458 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:09,422 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:13,641 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:17,423 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:21,233 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:25,211 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:29,296 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:32,739 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:35,748 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:35,748 | INFO | document_loader | Added batch 1 of 59 (1000 documents)
+2025-10-09 11:42:35,748 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 11:42:51,849 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:54,859 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:42:59,216 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:43:08,680 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:43:18,599 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:43:27,724 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:43:30,304 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:43:33,085 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:43:42,279 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:43:52,390 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:01,401 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:10,920 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:20,449 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:29,207 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:31,812 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:32,996 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:33,006 | INFO | document_loader | Added batch 2 of 59 (1000 documents)
+2025-10-09 11:44:33,008 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 11:44:48,544 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:44:58,847 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:45:08,870 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:45:18,315 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:45:28,774 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:45:38,931 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:45:49,676 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:45:59,592 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:09,456 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:20,035 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:31,567 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:35,542 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:37,483 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:39,382 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:43,521 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:48,855 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:46:48,857 | INFO | document_loader | Added batch 3 of 59 (1000 documents)
+2025-10-09 11:46:48,858 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 11:47:08,409 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:10,584 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:14,049 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:18,649 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:27,667 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:31,403 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:36,130 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:44,993 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:47:53,965 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:03,347 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:13,800 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:23,910 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:33,818 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:43,161 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:52,295 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:56,389 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:48:56,391 | INFO | document_loader | Added batch 4 of 59 (1000 documents)
+2025-10-09 11:48:56,391 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 11:49:18,017 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:49:27,235 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:49:36,559 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:49:45,608 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:49:55,920 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:50:04,739 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:50:14,834 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:50:24,440 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:50:33,634 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 11:50:45,613 | ERROR | document_loader | Failed to add documents to vectorstore: The write operation timed out
+2025-10-09 12:08:41,634 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 12:08:41,634 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 12:08:47,917 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 12:08:47,917 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 12:08:48,698 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 12:08:49,145 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 12:08:49,160 | INFO | document_loader | Qdrant collection created successfully.
+2025-10-09 12:08:49,404 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 12:08:49,578 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(1950-1987).csv
+2025-10-09 12:09:02,073 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(1987-2008).csv
+2025-10-09 12:09:18,814 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(2009-2011).csv
+2025-10-09 12:09:22,066 | INFO | utilities | Loading CSV: Data/indiankanoon_cases(2012-2025).csv
+2025-10-09 12:09:53,618 | INFO | utilities | Total documents created: 58176
+2025-10-09 12:09:53,844 | INFO | document_loader | Total documents to add: 58176
+2025-10-09 12:10:05,422 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:10:16,295 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:10:27,902 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:10:37,706 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:10:48,050 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:10:57,272 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:11:08,370 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:11:16,297 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:11:16,297 | INFO | document_loader | Added batch 1 of 117 (500 documents)
+2025-10-09 12:11:16,297 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 12:11:35,412 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:11:46,090 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:11:55,060 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:12:06,084 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:12:15,800 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:12:26,882 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:12:36,503 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:12:47,097 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:12:47,097 | INFO | document_loader | Added batch 2 of 117 (500 documents)
+2025-10-09 12:12:47,097 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 12:13:07,519 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:17,780 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:28,565 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:38,582 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:41,458 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:43,213 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:45,645 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:47,295 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:13:47,305 | INFO | document_loader | Added batch 3 of 117 (500 documents)
+2025-10-09 12:13:47,305 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 12:14:06,505 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:14:15,652 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:14:24,248 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:14:33,988 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:14:43,702 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:14:53,192 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:15:04,314 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:15:12,455 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:15:12,456 | INFO | document_loader | Added batch 4 of 117 (500 documents)
+2025-10-09 12:15:12,457 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 12:15:32,829 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:15:42,790 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:15:53,197 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:16:02,587 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:16:13,421 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:16:23,567 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:16:33,824 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:16:41,820 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:16:41,822 | INFO | document_loader | Added batch 5 of 117 (500 documents)
+2025-10-09 12:16:41,822 | INFO | document_loader | Waiting 10 seconds before uploading the next batch...
+2025-10-09 12:17:01,943 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:17:12,396 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:17:23,879 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:17:34,825 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:17:46,093 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:17:54,401 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:18:09,062 | INFO | _client | HTTP Request: PUT https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points?wait=true "HTTP/1.1 200 OK"
+2025-10-09 12:18:21,176 | ERROR | document_loader | Failed to add documents to vectorstore: The write operation timed out
+2025-10-09 16:08:30,417 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 16:08:30,417 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 16:08:37,020 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 16:08:37,024 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 16:08:37,839 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 16:08:37,842 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 16:08:38,117 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 16:08:40,082 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 16:08:40,083 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 16:08:40,395 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 16:08:44,412 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:08:45,605 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:08:46,908 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:08:46,950 | INFO | main | Retrieved 0 documents for query: if someone take my belonging forcefully than how should i proceed legally 
+2025-10-09 16:08:48,466 | INFO | utilities | LLM established successfully.
+2025-10-09 16:08:49,048 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-10-09 16:08:49,048 | ERROR | response_generator | Failed to generate structured response: Error code: 400 - {'error': {'message': 'The model `gemma2-9b-it` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-10-09 16:08:49,048 | ERROR | main | Error in main pipeline: Error code: 400 - {'error': {'message': 'The model `gemma2-9b-it` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-10-09 16:13:04,419 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 16:13:04,419 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 16:13:12,097 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 16:13:12,098 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 16:13:12,909 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 16:13:12,911 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 16:13:13,178 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 16:13:15,168 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 16:13:15,169 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 16:13:15,508 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 16:13:17,102 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:13:20,119 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:13:21,526 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:13:21,539 | INFO | main | Retrieved 0 documents for query: if someone take my belonging forcefully than how should i proceed legally
+2025-10-09 16:13:23,099 | INFO | utilities | LLM established successfully.
+2025-10-09 16:13:24,836 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:13:24,914 | INFO | response_generator | Response generated and parsed successfully.
+2025-10-09 16:45:32,603 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 16:45:32,603 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 16:45:40,606 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 16:45:40,608 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 16:45:41,424 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 16:45:41,424 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 16:45:41,735 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 16:45:43,757 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 16:45:43,757 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 16:45:44,116 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 16:45:56,787 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:45:57,707 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:45:59,065 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:45:59,081 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 16:45:59,847 | INFO | utilities | LLM established successfully.
+2025-10-09 16:46:01,776 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:46:01,876 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's see. The user is asking about how their salary will be determined if they don't have any proof after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010. 
+
+First, I need to understand what the case says. The key points are that when there's no acceptable evidence of income, the court assesses it based on minimum wage or other reasonable assumptions. For example, in the case, the Tribunal assessed the income at Rs.900 per month, which was the minimum wage at the time. They also considered that a roadside vendor might not have proper documents, so they estimated based on daily earnings (Rs.50 per day leading to Rs.1500/month).
+
+The user doesn't have salary proof, so the court would likely use similar methods. The case mentions that if there's no evidence, the income can be estimated based on minimum wage standards or other factors like expected income for their profession. Also, the multiplier for future earnings is applied based on age. 
+
+The answer should explain that without proof, the court will estimate income using minimum wage or other reasonable assumptions. They might look at the person's profession, daily earnings, or similar benchmarks. The example in the case shows that even without documents, they can use Rs.18,000 per annum as a base. Then, calculate loss of future earnings based on the percentage of disability and the multiplier related to age.
+
+I need to make sure the answer is based solely on the provided document. The case references the assessment method when there's no evidence, so the answer should mirror that. Also, mention that the court might not deduct expenses if there's no proof, as in the case where they didn't deduct one-third for living expenses.
+
+So, the answer would state that without salary proof, the court estimates income using minimum wage or other reasonable benchmarks. The example from the case uses Rs.18,000 per annum as a base, considering the minimum wage and daily earnings. Then, the loss of future earnings is calculated by applying a percentage of disability and a multiplier based on age. The references would include the case mentioned.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, the court may estimate income based on reasonable assumptions such as minimum wage standards or expected earnings for the individual's profession. For example, in this case, the Tribunal assessed the appellant's income at Rs.18,000/- per annum (Rs.1,500/- per month) based on the minimum wage and daily earnings (Rs.50/- per day) for a roadside vendor. Loss of future earnings is calculated by applying a percentage of disability to the estimated annual income and multiplying it by an age-based multiplier. The court emphasized that no deductions for personal expenses are required when income is estimated in this manner.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 16:46:01,876 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's see. The user is asking about how their salary will be determined if they don't have any proof after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010. 
+
+First, I need to understand what the case says. The key points are that when there's no acceptable evidence of income, the court assesses it based on minimum wage or other reasonable assumptions. For example, in the case, the Tribunal assessed the income at Rs.900 per month, which was the minimum wage at the time. They also considered that a roadside vendor might not have proper documents, so they estimated based on daily earnings (Rs.50 per day leading to Rs.1500/month).
+
+The user doesn't have salary proof, so the court would likely use similar methods. The case mentions that if there's no evidence, the income can be estimated based on minimum wage standards or other factors like expected income for their profession. Also, the multiplier for future earnings is applied based on age. 
+
+The answer should explain that without proof, the court will estimate income using minimum wage or other reasonable assumptions. They might look at the person's profession, daily earnings, or similar benchmarks. The example in the case shows that even without documents, they can use Rs.18,000 per annum as a base. Then, calculate loss of future earnings based on the percentage of disability and the multiplier related to age.
+
+I need to make sure the answer is based solely on the provided document. The case references the assessment method when there's no evidence, so the answer should mirror that. Also, mention that the court might not deduct expenses if there's no proof, as in the case where they didn't deduct one-third for living expenses.
+
+So, the answer would state that without salary proof, the court estimates income using minimum wage or other reasonable benchmarks. The example from the case uses Rs.18,000 per annum as a base, considering the minimum wage and daily earnings. Then, the loss of future earnings is calculated by applying a percentage of disability and a multiplier based on age. The references would include the case mentioned.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, the court may estimate income based on reasonable assumptions such as minimum wage standards or expected earnings for the individual's profession. For example, in this case, the Tribunal assessed the appellant's income at Rs.18,000/- per annum (Rs.1,500/- per month) based on the minimum wage and daily earnings (Rs.50/- per day) for a roadside vendor. Loss of future earnings is calculated by applying a percentage of disability to the estimated annual income and multiplying it by an age-based multiplier. The court emphasized that no deductions for personal expenses are required when income is estimated in this manner.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 16:50:58,482 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 16:50:58,482 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 16:51:05,487 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 16:51:05,490 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 16:51:06,423 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 16:51:06,426 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 16:51:06,696 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 16:51:08,699 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 16:51:08,699 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 16:51:09,106 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 16:51:22,626 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:51:23,649 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:51:24,571 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:51:24,573 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 16:51:26,344 | INFO | utilities | LLM established successfully.
+2025-10-09 16:51:28,630 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 16:51:28,816 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary would be determined if they don't have any proof after an accident. The documents provided include a case from the Supreme Court of India from 2010. 
+
+First, I need to understand the key points from the document. The case seems to discuss calculating loss of earnings when there's no documentary evidence. The Tribunal in the case assessed income based on minimum wage and reasonable assumptions. They mentioned that for someone like a roadside vendor, it's hard to have proper income records, so they used a minimum wage rate as a baseline.
+
+The user's situation is similar if they don't have salary proof. The answer should focus on the principles from the case: using minimum wage as a starting point, considering the person's occupation, and applying a multiplier based on age for future earnings. 
+
+I should check if the case provides specific formulas or percentages. The example calculations in the document use percentages of prior income (like 15%, 75%) and multipliers (17, 18) based on age. However, in the absence of proof, the Tribunal used Rs.900/month as minimum wage, adjusting it to Rs.1500/month considering the time of the accident. 
+
+The answer needs to explain that without proof, the court might estimate income based on minimum wage or industry standards, considering occupation and other factors. Also, mention the multiplier based on age for future loss calculation. The references should include the case provided since it's directly relevant. 
+
+Make sure not to mention the case by name unless the user asks, but the output schema requires a CaseTitle with title and judgment date. So, the title would be "Raj Kumar vs Ajay Kumar & Anr" and judgment date "18 October, 2010". 
+
+Putting it all together: the answer should state that in the absence of proof, income is estimated using minimum wage or occupation-based standards, then apply the loss percentage and multiplier. References include the given case. The title in the JSON should be the case details as per the schema.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, courts may estimate income based on reasonable assumptions, such as minimum wage or industry standards for the claimant's occupation. For example, in the referenced case, the Tribunal assessed income at Rs. 900/month (minimum wage) for a roadside vendor lacking evidence. Adjustments may be made for inflation or occupation-specific benchmarks (e.g., Rs. 1,500/month in this case). Loss of future earnings is calculated by applying a percentage of the estimated annual income (based on functional disability) and multiplying it by an age-appropriate factor (e.g., 18 for a 25-year-old).",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 16:51:28,816 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary would be determined if they don't have any proof after an accident. The documents provided include a case from the Supreme Court of India from 2010. 
+
+First, I need to understand the key points from the document. The case seems to discuss calculating loss of earnings when there's no documentary evidence. The Tribunal in the case assessed income based on minimum wage and reasonable assumptions. They mentioned that for someone like a roadside vendor, it's hard to have proper income records, so they used a minimum wage rate as a baseline.
+
+The user's situation is similar if they don't have salary proof. The answer should focus on the principles from the case: using minimum wage as a starting point, considering the person's occupation, and applying a multiplier based on age for future earnings. 
+
+I should check if the case provides specific formulas or percentages. The example calculations in the document use percentages of prior income (like 15%, 75%) and multipliers (17, 18) based on age. However, in the absence of proof, the Tribunal used Rs.900/month as minimum wage, adjusting it to Rs.1500/month considering the time of the accident. 
+
+The answer needs to explain that without proof, the court might estimate income based on minimum wage or industry standards, considering occupation and other factors. Also, mention the multiplier based on age for future loss calculation. The references should include the case provided since it's directly relevant. 
+
+Make sure not to mention the case by name unless the user asks, but the output schema requires a CaseTitle with title and judgment date. So, the title would be "Raj Kumar vs Ajay Kumar & Anr" and judgment date "18 October, 2010". 
+
+Putting it all together: the answer should state that in the absence of proof, income is estimated using minimum wage or occupation-based standards, then apply the loss percentage and multiplier. References include the given case. The title in the JSON should be the case details as per the schema.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, courts may estimate income based on reasonable assumptions, such as minimum wage or industry standards for the claimant's occupation. For example, in the referenced case, the Tribunal assessed income at Rs. 900/month (minimum wage) for a roadside vendor lacking evidence. Adjustments may be made for inflation or occupation-specific benchmarks (e.g., Rs. 1,500/month in this case). Loss of future earnings is calculated by applying a percentage of the estimated annual income (based on functional disability) and multiplying it by an age-appropriate factor (e.g., 18 for a 25-year-old).",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:05:11,355 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:05:11,355 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:05:18,313 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:05:18,321 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:05:19,180 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:05:19,180 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:05:19,450 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:05:20,670 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:05:20,670 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:05:20,975 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:05:35,622 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:05:36,539 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:05:37,963 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:05:37,979 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i dont have any salary proof
+2025-10-09 17:05:38,786 | INFO | utilities | LLM established successfully.
+2025-10-09 17:05:40,939 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:05:41,042 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary will be determined if they don't have any proof after an accident. The provided document is from the case Raj Kumar vs Ajay Kumar & Anr, decided in 2010 by the Supreme Court of India.
+
+First, I need to understand the key points from the document. The case discusses calculating loss of future earnings when there's no documentary evidence. The example given is a roadside vendor with no income proof. The Tribunal assessed the income at Rs. 900 per month, considering the minimum wage. Later, the court adjusted this to Rs. 1500 per month, assuming Rs. 50 per day, leading to Rs. 18,000 annually.
+
+The main principles here are: 
+1. When there's no proof, the court may use reasonable assumptions based on minimum wage or similar standards.
+2. The loss is calculated as a percentage of the assumed income, multiplied by a factor based on the person's age.
+3. For disabled claimants, the focus is on future earning loss, not dependency, so no deductions for personal expenses.
+
+The user doesn't have salary proof, so the answer should explain that the court will estimate income based on reasonable assumptions, like minimum wage or industry standards. The multiplier depends on age. The example in the document uses 20% of the assumed income for a 25-year-old with a multiplier of 18. 
+
+I need to structure the answer to first state that the salary is determined by reasonable assumptions if there's no proof. Then mention the factors: minimum wage, similar jobs, and age-based multiplier. Use the example from the case to illustrate. Also, note that personal expenses aren't deducted here. 
+
+Check if there are any other relevant parts. The document also mentions that for non-fatal accidents, it's future earning loss, not dependency. That's important to clarify. 
+
+Make sure not to mention the case name unless necessary, but the user didn't ask for a specific case. The references should include the case title and date as per the schema. 
+
+So the answer should be clear, step-by-step: assume income based on minimum wage or similar, calculate loss percentage, apply multiplier. Use the example figures from the case but not the case name. The references will include the case details as per the schema.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, the court may determine income based on reasonable assumptions such as minimum wage standards or industry norms. For instance, if a claimant lacks evidence, the court might estimate income at Rs. 1,500 per month (Rs. 18,000 annually) as a baseline. The loss of future earnings is then calculated as a percentage of this assumed income (e.g., 20% for partial disability) multiplied by an age-based multiplier (e.g., 18 for a 25-year-old). This approach ensures compensation for lost earning capacity without requiring formal salary proof.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:05:41,042 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary will be determined if they don't have any proof after an accident. The provided document is from the case Raj Kumar vs Ajay Kumar & Anr, decided in 2010 by the Supreme Court of India.
+
+First, I need to understand the key points from the document. The case discusses calculating loss of future earnings when there's no documentary evidence. The example given is a roadside vendor with no income proof. The Tribunal assessed the income at Rs. 900 per month, considering the minimum wage. Later, the court adjusted this to Rs. 1500 per month, assuming Rs. 50 per day, leading to Rs. 18,000 annually.
+
+The main principles here are: 
+1. When there's no proof, the court may use reasonable assumptions based on minimum wage or similar standards.
+2. The loss is calculated as a percentage of the assumed income, multiplied by a factor based on the person's age.
+3. For disabled claimants, the focus is on future earning loss, not dependency, so no deductions for personal expenses.
+
+The user doesn't have salary proof, so the answer should explain that the court will estimate income based on reasonable assumptions, like minimum wage or industry standards. The multiplier depends on age. The example in the document uses 20% of the assumed income for a 25-year-old with a multiplier of 18. 
+
+I need to structure the answer to first state that the salary is determined by reasonable assumptions if there's no proof. Then mention the factors: minimum wage, similar jobs, and age-based multiplier. Use the example from the case to illustrate. Also, note that personal expenses aren't deducted here. 
+
+Check if there are any other relevant parts. The document also mentions that for non-fatal accidents, it's future earning loss, not dependency. That's important to clarify. 
+
+Make sure not to mention the case name unless necessary, but the user didn't ask for a specific case. The references should include the case title and date as per the schema. 
+
+So the answer should be clear, step-by-step: assume income based on minimum wage or similar, calculate loss percentage, apply multiplier. Use the example figures from the case but not the case name. The references will include the case details as per the schema.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, the court may determine income based on reasonable assumptions such as minimum wage standards or industry norms. For instance, if a claimant lacks evidence, the court might estimate income at Rs. 1,500 per month (Rs. 18,000 annually) as a baseline. The loss of future earnings is then calculated as a percentage of this assumed income (e.g., 20% for partial disability) multiplied by an age-based multiplier (e.g., 18 for a 25-year-old). This approach ensures compensation for lost earning capacity without requiring formal salary proof.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:10:51,250 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:10:51,254 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:10:58,398 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:10:58,403 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:10:59,314 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:10:59,314 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:10:59,617 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:11:01,814 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:11:01,822 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:11:02,125 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:11:06,883 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:11:08,066 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:11:09,348 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:11:09,348 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i dont have any salary proof
+2025-10-09 17:11:11,029 | INFO | utilities | LLM established successfully.
+2025-10-09 17:11:12,725 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:11:12,869 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any proof after an accident. The document provided is from the case Raj Kumar vs Ajay Kumar & Anr, dated October 18, 2010.
+
+First, I need to extract the relevant information from the document. The case mentions that when there's no acceptable evidence of income, the tribunal assessed the income based on the minimum wage. Specifically, they used Rs.891 per month as the minimum wage and considered Rs.1500 per month (Rs.50 per day) as a reasonable assumption. The loss of earning was calculated as 20% of the annual income.
+
+The user doesn't have salary proof, so the answer should reference this case. The key points are the absence of documentary evidence and the tribunal's approach to estimate income based on minimum wage or daily earnings. Also, the calculation example given in the case (20% for functional disability) might be relevant if the user is claiming loss of earnings due to disability.
+
+I need to structure the answer to explain that in the absence of proof, the court may estimate income based on minimum wage or other reasonable assumptions. The answer should mention the specific case and its judgment date. Also, include the references section with the case details. Make sure not to add any other cases or information not in the provided document. Check that the JSON format is correct, with the title as the case title and judgment date, the answer summarizing the key points, and the references listing the case.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary evidence of income, the tribunal may estimate income based on reasonable assumptions such as minimum wage or daily earnings. For example, in this case, the tribunal assessed income at Rs.1,500/month (Rs.50/day) or Rs.18,000/year, even without specific proof. Loss of earnings due to disability was calculated as a percentage of this estimated income (20% in this instance).",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:11:12,869 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any proof after an accident. The document provided is from the case Raj Kumar vs Ajay Kumar & Anr, dated October 18, 2010.
+
+First, I need to extract the relevant information from the document. The case mentions that when there's no acceptable evidence of income, the tribunal assessed the income based on the minimum wage. Specifically, they used Rs.891 per month as the minimum wage and considered Rs.1500 per month (Rs.50 per day) as a reasonable assumption. The loss of earning was calculated as 20% of the annual income.
+
+The user doesn't have salary proof, so the answer should reference this case. The key points are the absence of documentary evidence and the tribunal's approach to estimate income based on minimum wage or daily earnings. Also, the calculation example given in the case (20% for functional disability) might be relevant if the user is claiming loss of earnings due to disability.
+
+I need to structure the answer to explain that in the absence of proof, the court may estimate income based on minimum wage or other reasonable assumptions. The answer should mention the specific case and its judgment date. Also, include the references section with the case details. Make sure not to add any other cases or information not in the provided document. Check that the JSON format is correct, with the title as the case title and judgment date, the answer summarizing the key points, and the references listing the case.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary evidence of income, the tribunal may estimate income based on reasonable assumptions such as minimum wage or daily earnings. For example, in this case, the tribunal assessed income at Rs.1,500/month (Rs.50/day) or Rs.18,000/year, even without specific proof. Loss of earnings due to disability was calculated as a percentage of this estimated income (20% in this instance).",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:17:30,785 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:17:30,785 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:17:38,980 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:17:38,980 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:17:39,801 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:17:39,801 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:17:40,105 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:17:42,275 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:17:42,275 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:17:42,667 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:17:56,994 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:17:57,807 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:17:58,540 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:17:58,540 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i dont have any salary proof
+2025-10-09 17:17:59,381 | INFO | utilities | LLM established successfully.
+2025-10-09 17:18:01,306 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:18:01,421 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any proof after an accident. The provided document is from the case Raj Kumar vs Ajay Kumar & Anr, decided in 2010 by the Supreme Court of India.
+
+First, I need to extract the relevant information from the document. The key points here are about determining income when there's no documentary evidence. The case mentions that the Tribunal assessed the appellant's income at Rs.900 per month, considering the minimum wage. They also adjusted it to Rs.1500 per month (Rs.18,000 per annum) based on the accident year (1991) even without documents.
+
+The user doesn't have salary proof, so the answer should focus on how courts handle such situations. The document states that for a disabled claimant, future loss of earnings is calculated based on their income prior to the accident. If there's no evidence, the court may use the minimum wage or an estimated income based on reasonable assumptions, like daily earnings.
+
+The example in the case uses a multiplier based on age to calculate future losses. The Tribunal's approach was to use the minimum wage as a baseline when there's no proof. Also, the answer should mention that personal expenses aren't deducted from the income when calculating loss of earnings for the claimant.
+
+I need to structure the answer clearly, referencing the case and its judgment date. The references section should include the case title and date. Since the user didn't ask for specific cases, but the answer refers to this case, it's necessary to include it in the references. The answer should explain the method of determining income without proof, using minimum wage or estimated daily earnings, and the calculation method with the multiplier based on age and disability percentage.
+
+Make sure the JSON output follows the schema provided, with title as the case reference, answer as the explanation, and references listing the case. Avoid any markdown and keep it formal yet concise.
+</think>
+
+{"title": {"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}, "answer": "In the absence of documentary proof of salary, courts may determine income based on reasonable assumptions, such as the minimum wage or estimated earnings derived from daily work rates. For example, in *Raj Kumar vs Ajay Kumar & Anr*, the Tribunal assessed the claimant's income at Rs.18,000 per annum (Rs.1,500 per month) based on the minimum wage and daily earnings (Rs.50/day), even without formal evidence. Future loss of earnings is calculated by applying a percentage of disability to this estimated income and multiplying it by a factor based on the claimant's age. Personal expenses are not deducted from the income calculation for non-fatal injury claims.", "references": [{"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}]}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:18:01,421 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any proof after an accident. The provided document is from the case Raj Kumar vs Ajay Kumar & Anr, decided in 2010 by the Supreme Court of India.
+
+First, I need to extract the relevant information from the document. The key points here are about determining income when there's no documentary evidence. The case mentions that the Tribunal assessed the appellant's income at Rs.900 per month, considering the minimum wage. They also adjusted it to Rs.1500 per month (Rs.18,000 per annum) based on the accident year (1991) even without documents.
+
+The user doesn't have salary proof, so the answer should focus on how courts handle such situations. The document states that for a disabled claimant, future loss of earnings is calculated based on their income prior to the accident. If there's no evidence, the court may use the minimum wage or an estimated income based on reasonable assumptions, like daily earnings.
+
+The example in the case uses a multiplier based on age to calculate future losses. The Tribunal's approach was to use the minimum wage as a baseline when there's no proof. Also, the answer should mention that personal expenses aren't deducted from the income when calculating loss of earnings for the claimant.
+
+I need to structure the answer clearly, referencing the case and its judgment date. The references section should include the case title and date. Since the user didn't ask for specific cases, but the answer refers to this case, it's necessary to include it in the references. The answer should explain the method of determining income without proof, using minimum wage or estimated daily earnings, and the calculation method with the multiplier based on age and disability percentage.
+
+Make sure the JSON output follows the schema provided, with title as the case reference, answer as the explanation, and references listing the case. Avoid any markdown and keep it formal yet concise.
+</think>
+
+{"title": {"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}, "answer": "In the absence of documentary proof of salary, courts may determine income based on reasonable assumptions, such as the minimum wage or estimated earnings derived from daily work rates. For example, in *Raj Kumar vs Ajay Kumar & Anr*, the Tribunal assessed the claimant's income at Rs.18,000 per annum (Rs.1,500 per month) based on the minimum wage and daily earnings (Rs.50/day), even without formal evidence. Future loss of earnings is calculated by applying a percentage of disability to this estimated income and multiplying it by a factor based on the claimant's age. Personal expenses are not deducted from the income calculation for non-fatal injury claims.", "references": [{"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}]}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:20:52,426 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:20:52,426 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:20:59,986 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:20:59,995 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:21:00,889 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:21:00,889 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:21:01,162 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:21:03,220 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:21:03,220 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:21:03,550 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:21:09,518 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:21:10,338 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:21:11,339 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:21:11,347 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 17:21:13,175 | INFO | utilities | LLM established successfully.
+2025-10-09 17:21:15,559 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:21:15,675 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any proof after an accident. The documents provided refer to a case where the Supreme Court of India dealt with a similar situation.
+
+First, I need to check the case details. The case is Raj Kumar vs Ajay Kumar & Anr from 2010. In that case, the court addressed the assessment of income when there's no documentary evidence. The key points from the document mention that the tribunal assessed the income based on the minimum wage and a daily rate. They considered the appellant's income as Rs. 1500 per month (Rs. 50 per day) even without proof.
+
+The user's situation is similar because they don't have salary proof. So, the answer should reference this case and explain that income can be estimated using the minimum wage or a reasonable daily rate. The answer should also mention that the loss of earning is calculated as a percentage of the assessed income, as in the example where 20% was used for functional disability.
+
+I need to structure the JSON response. The title should be the case title and judgment date. The answer should summarize the court's approach. References should include the case details. Make sure not to add any extra information beyond the provided documents. Also, avoid mentioning other cases unless specified, which they aren't here. Check the schema to ensure all required fields are present and correctly formatted.
+</think>
+
+{"title": {"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}, "answer": "In the absence of documentary evidence of income, the court may assess income based on reasonable assumptions, such as the minimum wage or a daily earnings rate. For example, in *Raj Kumar vs Ajay Kumar & Anr*, the Tribunal estimated the appellant's income at Rs. 1,500 per month (Rs. 50 per day) despite no proof, aligning with the minimum wage. Loss of earnings due to disability was then calculated as a percentage of this assessed income (20% in that case).", "references": [{"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}]}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:21:15,675 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any proof after an accident. The documents provided refer to a case where the Supreme Court of India dealt with a similar situation.
+
+First, I need to check the case details. The case is Raj Kumar vs Ajay Kumar & Anr from 2010. In that case, the court addressed the assessment of income when there's no documentary evidence. The key points from the document mention that the tribunal assessed the income based on the minimum wage and a daily rate. They considered the appellant's income as Rs. 1500 per month (Rs. 50 per day) even without proof.
+
+The user's situation is similar because they don't have salary proof. So, the answer should reference this case and explain that income can be estimated using the minimum wage or a reasonable daily rate. The answer should also mention that the loss of earning is calculated as a percentage of the assessed income, as in the example where 20% was used for functional disability.
+
+I need to structure the JSON response. The title should be the case title and judgment date. The answer should summarize the court's approach. References should include the case details. Make sure not to add any extra information beyond the provided documents. Also, avoid mentioning other cases unless specified, which they aren't here. Check the schema to ensure all required fields are present and correctly formatted.
+</think>
+
+{"title": {"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}, "answer": "In the absence of documentary evidence of income, the court may assess income based on reasonable assumptions, such as the minimum wage or a daily earnings rate. For example, in *Raj Kumar vs Ajay Kumar & Anr*, the Tribunal estimated the appellant's income at Rs. 1,500 per month (Rs. 50 per day) despite no proof, aligning with the minimum wage. Loss of earnings due to disability was then calculated as a percentage of this assessed income (20% in that case).", "references": [{"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}]}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:27:36,422 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:27:36,422 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:27:44,478 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:27:44,478 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:27:45,281 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:27:45,290 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:27:45,549 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:27:48,267 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:27:48,267 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:27:48,719 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:27:56,458 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:27:57,379 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:27:58,097 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:27:58,097 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 17:27:59,928 | INFO | utilities | LLM established successfully.
+2025-10-09 17:28:01,677 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:28:01,833 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any salary proof after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010.
+
+First, I need to look at the key points in the documents. The case mentions that when there's no acceptable evidence of income, the tribunal assessed it at Rs.900 per month, which was the minimum wage at the time. They also talk about calculating loss of future earnings using a multiplier based on age. For example, in the case, the appellant's income was assessed at Rs.18,000 per annum, and the multiplier was 18 for someone aged 25.
+
+So, applying this to the user's situation: if they don't have salary proof, the court might use the minimum wage as a baseline. Then, they'd calculate the loss of future earnings by taking a percentage of that estimated income and multiplying it by a factor based on the person's age. The example in the document uses 75% of prior income for loss calculation and applies a multiplier. However, in the case where there's no evidence, they default to minimum wage.
+
+I need to make sure not to mention any specific cases unless the query asks for it. The user didn't mention a specific case, so the answer should focus on the general approach from the provided documents. Also, the references should include the case mentioned in the metadata. The answer should be concise, using the information from the documents without adding any external knowledge. The JSON structure needs to follow the schema provided, including title, answer, and references. The references should be an array of CaseTitle objects. Let me check the schema again to confirm. Yes, the title is the case title and judgment date, answer explains the determination method, and references include the case. Alright, that should cover it.
+</think>
+
+{"title": {"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}, "answer": "In the absence of salary proof, the court may assess income based on minimum wage standards or other reasonable benchmarks. For example, in the referenced case, the tribunal assessed income at Rs.900/month (minimum wage) when no evidence was provided. Loss of future earnings is calculated by estimating annual income, applying a percentage loss (e.g., 75% for severe disability), and multiplying by an age-based factor (e.g., 17–18 years for a 25-year-old).", "references": [{"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}]}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:28:01,842 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking how their salary will be determined if they don't have any salary proof after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010.
+
+First, I need to look at the key points in the documents. The case mentions that when there's no acceptable evidence of income, the tribunal assessed it at Rs.900 per month, which was the minimum wage at the time. They also talk about calculating loss of future earnings using a multiplier based on age. For example, in the case, the appellant's income was assessed at Rs.18,000 per annum, and the multiplier was 18 for someone aged 25.
+
+So, applying this to the user's situation: if they don't have salary proof, the court might use the minimum wage as a baseline. Then, they'd calculate the loss of future earnings by taking a percentage of that estimated income and multiplying it by a factor based on the person's age. The example in the document uses 75% of prior income for loss calculation and applies a multiplier. However, in the case where there's no evidence, they default to minimum wage.
+
+I need to make sure not to mention any specific cases unless the query asks for it. The user didn't mention a specific case, so the answer should focus on the general approach from the provided documents. Also, the references should include the case mentioned in the metadata. The answer should be concise, using the information from the documents without adding any external knowledge. The JSON structure needs to follow the schema provided, including title, answer, and references. The references should be an array of CaseTitle objects. Let me check the schema again to confirm. Yes, the title is the case title and judgment date, answer explains the determination method, and references include the case. Alright, that should cover it.
+</think>
+
+{"title": {"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}, "answer": "In the absence of salary proof, the court may assess income based on minimum wage standards or other reasonable benchmarks. For example, in the referenced case, the tribunal assessed income at Rs.900/month (minimum wage) when no evidence was provided. Loss of future earnings is calculated by estimating annual income, applying a percentage loss (e.g., 75% for severe disability), and multiplying by an age-based factor (e.g., 17–18 years for a 25-year-old).", "references": [{"title": "Raj Kumar vs Ajay Kumar & Anr", "judgment_date": "18 October, 2010"}]}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:36:37,801 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:36:37,801 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:36:44,680 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:36:44,680 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:36:45,572 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:36:45,572 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:36:45,833 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:36:47,891 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:36:47,891 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:36:48,217 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:37:02,358 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:37:03,269 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:37:04,302 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:37:04,305 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 17:37:05,219 | INFO | utilities | LLM established successfully.
+2025-10-09 17:37:07,060 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:37:07,151 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary would be determined if they don't have any proof of income after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010. 
+
+First, I need to understand the key points from the document. The case discusses calculating loss of future earnings when there's no documentary evidence. The Tribunal in the case considered the minimum wage and estimated income based on that. For example, they assumed Rs. 1500 per month (Rs. 50 per day) for a roadside vendor when there was no proof.
+
+The user's situation is similar if they lack salary proof. The answer should explain that in such cases, courts might use the minimum wage or other reasonable estimates. The example from the document uses 1500/month as a baseline. Also, the calculation involves determining the percentage of loss due to disability and multiplying by a factor based on age.
+
+I need to structure the answer to mention that without proof, the court may refer to minimum wage or other benchmarks. The references should include the case mentioned. Also, the answer should outline the steps: estimating income, calculating loss percentage, applying the multiplier. Make sure to use the case details as an example but not relate it directly to the user's specific case.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of income, courts may estimate salary based on reasonable assumptions such as minimum wage or industry benchmarks. For example, in *Raj Kumar vs Ajay Kumar & Anr* (2010), the Tribunal assessed income at Rs. 1,500/month (Rs. 50/day) for a roadside vendor lacking evidence. The loss of future earnings is calculated by: (1) estimating annual income, (2) determining the percentage of loss due to disability, and (3) applying a multiplier based on the claimant’s age. For instance, a 25-year-old with a 20% disability and an estimated Rs. 18,000 annual income would have a loss of Rs. 3,600/year (20% of Rs. 18,000), multiplied by 18 (age-based multiplier), resulting in Rs. 64,800 total loss.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:37:07,151 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary would be determined if they don't have any proof of income after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010. 
+
+First, I need to understand the key points from the document. The case discusses calculating loss of future earnings when there's no documentary evidence. The Tribunal in the case considered the minimum wage and estimated income based on that. For example, they assumed Rs. 1500 per month (Rs. 50 per day) for a roadside vendor when there was no proof.
+
+The user's situation is similar if they lack salary proof. The answer should explain that in such cases, courts might use the minimum wage or other reasonable estimates. The example from the document uses 1500/month as a baseline. Also, the calculation involves determining the percentage of loss due to disability and multiplying by a factor based on age.
+
+I need to structure the answer to mention that without proof, the court may refer to minimum wage or other benchmarks. The references should include the case mentioned. Also, the answer should outline the steps: estimating income, calculating loss percentage, applying the multiplier. Make sure to use the case details as an example but not relate it directly to the user's specific case.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of income, courts may estimate salary based on reasonable assumptions such as minimum wage or industry benchmarks. For example, in *Raj Kumar vs Ajay Kumar & Anr* (2010), the Tribunal assessed income at Rs. 1,500/month (Rs. 50/day) for a roadside vendor lacking evidence. The loss of future earnings is calculated by: (1) estimating annual income, (2) determining the percentage of loss due to disability, and (3) applying a multiplier based on the claimant’s age. For instance, a 25-year-old with a 20% disability and an estimated Rs. 18,000 annual income would have a loss of Rs. 3,600/year (20% of Rs. 18,000), multiplied by 18 (age-based multiplier), resulting in Rs. 64,800 total loss.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:43:03,310 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:43:03,310 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:43:11,715 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:43:11,715 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:43:12,636 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:43:12,636 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:43:12,897 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:43:12,952 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:43:12,952 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:43:13,284 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:43:14,685 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:43:16,016 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:43:16,772 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:43:16,772 | INFO | main | Retrieved 0 documents for query: if someone forcefully take my think than how should i proceed legally
+2025-10-09 17:43:18,288 | INFO | utilities | LLM established successfully.
+2025-10-09 17:43:20,458 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:43:20,565 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's see. The user is asking what to do if someone forcefully takes their thoughts. Hmm, that's a bit abstract. Wait, maybe they meant "things" instead of "thoughts"? That would make more sense. But I have to work with what's given.
+
+First, I need to check the legal documents provided. The user mentioned that there are no documents listed, so I can't reference any specific cases or laws. The rules say not to relate to any specific case unless asked, so I should focus on general legal principles.
+
+Forcefully taking someone's property is a civil issue, typically addressed through property law. The user might be referring to theft or conversion. Legally, they should document the incident, report it to authorities, and possibly seek a civil remedy. But since there are no documents provided, I can't cite any specific laws or cases. I need to make sure the answer is general and based on standard legal procedures.
+
+Wait, the user wrote "thoughts" literally. That's odd. Maybe it's a typo. If it's about thoughts, that's more about privacy or intellectual property, but that's a stretch. Since the documents are empty, I have to assume it's a typo for "things." So proceed with the standard response for property theft.
+
+The answer should outline steps like reporting to police, gathering evidence, and considering civil action. Also, mention consulting a lawyer. Since there are no references, the references array will be null. The title should be null because there's no specific case mentioned. Make sure the JSON is correctly formatted without any case references.
+</think>
+
+{
+  "title": null,
+  "answer": "If someone forcefully takes your property, you should: (1) Immediately report the incident to local law enforcement to file a police report; (2) Document the incident with photographs, witness statements, and any available evidence; (3) Consult a qualified attorney to explore civil remedies such as filing a claim for recovery of property or damages; and (4) Preserve all evidence to support your legal claims. Specific procedures may vary depending on jurisdiction and circumstances.",
+  "references": null
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:43:20,565 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's see. The user is asking what to do if someone forcefully takes their thoughts. Hmm, that's a bit abstract. Wait, maybe they meant "things" instead of "thoughts"? That would make more sense. But I have to work with what's given.
+
+First, I need to check the legal documents provided. The user mentioned that there are no documents listed, so I can't reference any specific cases or laws. The rules say not to relate to any specific case unless asked, so I should focus on general legal principles.
+
+Forcefully taking someone's property is a civil issue, typically addressed through property law. The user might be referring to theft or conversion. Legally, they should document the incident, report it to authorities, and possibly seek a civil remedy. But since there are no documents provided, I can't cite any specific laws or cases. I need to make sure the answer is general and based on standard legal procedures.
+
+Wait, the user wrote "thoughts" literally. That's odd. Maybe it's a typo. If it's about thoughts, that's more about privacy or intellectual property, but that's a stretch. Since the documents are empty, I have to assume it's a typo for "things." So proceed with the standard response for property theft.
+
+The answer should outline steps like reporting to police, gathering evidence, and considering civil action. Also, mention consulting a lawyer. Since there are no references, the references array will be null. The title should be null because there's no specific case mentioned. Make sure the JSON is correctly formatted without any case references.
+</think>
+
+{
+  "title": null,
+  "answer": "If someone forcefully takes your property, you should: (1) Immediately report the incident to local law enforcement to file a police report; (2) Document the incident with photographs, witness statements, and any available evidence; (3) Consult a qualified attorney to explore civil remedies such as filing a claim for recovery of property or damages; and (4) Preserve all evidence to support your legal claims. Specific procedures may vary depending on jurisdiction and circumstances.",
+  "references": null
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:54:42,273 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 17:54:42,274 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 17:54:49,466 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 17:54:49,466 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 17:54:50,404 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 17:54:50,404 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 17:54:50,673 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 17:54:52,722 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 17:54:52,722 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 17:54:53,031 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 17:55:05,550 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:55:06,981 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:55:08,008 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:55:08,012 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 17:55:09,986 | INFO | utilities | LLM established successfully.
+2025-10-09 17:55:11,743 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 17:55:11,901 | ERROR | response_generator | Response generation failed: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary would be determined if they don't have any proof after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010.
+
+First, I need to look at the key points from the document. The case discusses scenarios where there's no acceptable evidence of income. The Tribunal mentioned that in such cases, the income can be assessed based on the minimum wage. For example, they used Rs.900 per month as the minimum wage when there was no documentation. They also adjusted this to Rs.1500 per month (Rs.50 per day) considering the time of the accident in 1991.
+
+The user doesn't have salary proof, so the answer should reference this case. The Tribunal's approach was to use a reasonable estimate, like minimum wage or daily earnings, especially for informal workers who might not keep records. The calculation examples in the document show how loss of future earnings is determined using a percentage of the estimated income multiplied by an age-based factor.
+
+I need to structure the answer to state that without proof, the court may estimate income based on factors like minimum wage, occupation, and daily earnings. The references should include the case details. Also, the answer must not mention any other cases unless specified, which it isn't here. Make sure the JSON is correctly formatted with the title, answer, and references as per the schema.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, courts may estimate income based on reasonable assumptions such as minimum wage or occupation-based earnings. For instance, in the referenced case, the Tribunal assessed income at Rs.900/month (minimum wage) when no evidence was available. If the claimant’s occupation or daily earnings can be established (e.g., Rs.50/day for a roadside vendor), annual income may be estimated accordingly (e.g., Rs.1,500/month or Rs.18,000/year). Loss of future earnings is then calculated using a percentage of this estimated income, multiplied by an age-based factor.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 17:55:11,908 | ERROR | main | Error in main pipeline: Invalid json output: <think>
+Okay, let's tackle this query. The user is asking about how their salary would be determined if they don't have any proof after an accident. The documents provided are from a case called Raj Kumar vs Ajay Kumar & Anr from 2010.
+
+First, I need to look at the key points from the document. The case discusses scenarios where there's no acceptable evidence of income. The Tribunal mentioned that in such cases, the income can be assessed based on the minimum wage. For example, they used Rs.900 per month as the minimum wage when there was no documentation. They also adjusted this to Rs.1500 per month (Rs.50 per day) considering the time of the accident in 1991.
+
+The user doesn't have salary proof, so the answer should reference this case. The Tribunal's approach was to use a reasonable estimate, like minimum wage or daily earnings, especially for informal workers who might not keep records. The calculation examples in the document show how loss of future earnings is determined using a percentage of the estimated income multiplied by an age-based factor.
+
+I need to structure the answer to state that without proof, the court may estimate income based on factors like minimum wage, occupation, and daily earnings. The references should include the case details. Also, the answer must not mention any other cases unless specified, which it isn't here. Make sure the JSON is correctly formatted with the title, answer, and references as per the schema.
+</think>
+
+{
+  "title": {
+    "title": "Raj Kumar vs Ajay Kumar & Anr",
+    "judgment_date": "18 October, 2010"
+  },
+  "answer": "In the absence of documentary proof of salary, courts may estimate income based on reasonable assumptions such as minimum wage or occupation-based earnings. For instance, in the referenced case, the Tribunal assessed income at Rs.900/month (minimum wage) when no evidence was available. If the claimant’s occupation or daily earnings can be established (e.g., Rs.50/day for a roadside vendor), annual income may be estimated accordingly (e.g., Rs.1,500/month or Rs.18,000/year). Loss of future earnings is then calculated using a percentage of this estimated income, multiplied by an age-based factor.",
+  "references": [
+    {
+      "title": "Raj Kumar vs Ajay Kumar & Anr",
+      "judgment_date": "18 October, 2010"
+    }
+  ]
+}
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-10-09 18:01:02,304 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 18:01:02,304 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 18:01:09,075 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 18:01:09,077 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 18:01:10,000 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 18:01:10,003 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 18:01:10,308 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 18:01:12,407 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 18:01:12,407 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 18:01:12,760 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 18:01:13,783 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-10-09 18:01:13,783 | ERROR | main | Error in main pipeline: Error code: 400 - {'error': {'message': "'messages' must contain the word 'json' in some form, to use 'response_format' of type 'json_object'.", 'type': 'invalid_request_error', 'param': 'messages', 'code': None}}
+2025-10-09 18:12:33,035 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 18:12:33,035 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 18:12:42,239 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 18:12:42,245 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 18:12:43,095 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 18:12:43,095 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 18:12:43,377 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 18:12:44,582 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 18:12:44,582 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 18:12:44,891 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 18:12:55,027 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:12:59,110 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:13:03,245 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:13:03,248 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+
+
+2025-10-09 18:13:04,902 | INFO | utilities | LLM established successfully.
+2025-10-09 18:13:05,787 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:13:05,811 | ERROR | response_generator | Response generation failed: 'dict' object has no attribute 'title'
+2025-10-09 18:13:05,811 | ERROR | main | Error in main pipeline: 'dict' object has no attribute 'title'
+2025-10-09 18:16:16,363 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 18:16:16,363 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 18:16:24,330 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 18:16:24,330 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 18:16:25,146 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 18:16:25,146 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 18:16:25,461 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 18:16:26,553 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 18:16:26,553 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 18:16:26,876 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 18:16:39,339 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:16:42,158 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:16:43,994 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:16:44,001 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+
+
+2025-10-09 18:16:45,604 | INFO | utilities | LLM established successfully.
+2025-10-09 18:16:46,310 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:16:46,330 | INFO | response_generator | Structured legal response generated successfully.
+2025-10-09 18:25:36,911 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 18:25:36,913 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 18:25:44,774 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 18:25:44,774 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 18:25:46,621 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 18:25:46,621 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 18:25:46,918 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 18:25:49,023 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 18:25:49,031 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 18:25:49,385 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 18:26:06,657 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:26:07,390 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:26:08,416 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:26:08,416 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 18:26:09,293 | INFO | utilities | LLM established successfully.
+2025-10-09 18:26:10,060 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:26:10,076 | INFO | response_generator | Structured legal response generated successfully.
+2025-10-09 18:28:00,397 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 18:28:00,397 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 18:28:07,430 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 18:28:07,430 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 18:28:08,349 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 18:28:08,387 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 18:28:08,670 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 18:28:10,751 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 18:28:10,760 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 18:28:11,076 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 18:28:24,113 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:28:25,772 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:28:26,770 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:28:26,774 | INFO | main | Retrieved 1 documents for query: if i met an accident how my salary will be determined if i don't have any salary proof
+2025-10-09 18:28:28,550 | INFO | utilities | LLM established successfully.
+2025-10-09 18:28:29,328 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:28:29,359 | INFO | response_generator | Structured legal response generated successfully.
+2025-10-09 18:31:22,254 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 18:31:22,254 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 18:31:29,556 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 18:31:29,557 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 18:31:30,503 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 18:31:30,506 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 18:31:30,825 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 18:31:32,889 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 18:31:32,889 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 18:31:33,351 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 18:31:38,978 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:31:40,198 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:31:41,431 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:31:43,990 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:31:44,713 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:31:44,735 | INFO | main | Retrieved 2 documents for query: if a lower caste women married to another lower caste man, can she uses her husband caste to participate in elections?
+2025-10-09 18:31:46,461 | INFO | utilities | LLM established successfully.
+2025-10-09 18:31:47,266 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:31:47,305 | INFO | response_generator | Structured legal response generated successfully.
+2025-10-09 18:34:38,795 | INFO | SentenceTransformer | Use pytorch device_name: cpu
+2025-10-09 18:34:38,795 | INFO | SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 18:34:45,645 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+2025-10-09 18:34:45,653 | INFO | utilities | Qdrant client established successfully.
+2025-10-09 18:34:46,576 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/exists "HTTP/1.1 200 OK"
+2025-10-09 18:34:46,576 | INFO | document_loader | Qdrant collection already exists.
+2025-10-09 18:34:46,835 | INFO | _client | HTTP Request: GET https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases "HTTP/1.1 200 OK"
+2025-10-09 18:34:46,890 | INFO | utilities | Retriever LLM established successfully.
+2025-10-09 18:34:46,890 | INFO | data_retriever | ContextualCompressionRetriever set up successfully.
+2025-10-09 18:34:47,213 | INFO | _client | HTTP Request: POST https://93bfd3a6-8eee-4550-986d-4a5f0868655a.us-west-1-0.aws.cloud.qdrant.io:6333/collections/indiankanoon_cases/points/query "HTTP/1.1 200 OK"
+2025-10-09 18:34:48,622 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:34:50,260 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:34:51,178 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:34:52,107 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:34:53,119 | INFO | _client | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:34:53,133 | INFO | main | Retrieved 0 documents for query: if someone take my belonging forcefully and is not returning me anythingh than what legal action i should take 
+2025-10-09 18:34:54,484 | INFO | utilities | LLM established successfully.
+2025-10-09 18:34:54,893 | INFO | _client | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-09 18:34:54,900 | INFO | response_generator | Structured legal response generated successfully.

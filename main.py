@@ -1,46 +1,56 @@
-import sys
-import csv
-import os
-from langchain_community.document_loaders import CSVLoader
-from qdrant_client import QdrantClient
-from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_qdrant import QdrantVectorStore
-from dotenv import load_dotenv
-from qdrant_client.models import VectorParams, Distance
+from fastapi import FastAPI
+from pydantic import BaseModel
+import uvicorn
+from src.components.document_loader import pdfLoaderConstants
+from src.components.data_retriever import DataRetriever
+from src.components.response_generator import ResponseGenerator
+from src.logger import logger
 
-load_dotenv()
+app = FastAPI()
 
-collection_name = "indiankanoon_cases"
-qdrant_api_key = os.getenv("QDRANT_API_KEY")
-qdrant_url = os.getenv("QDRANT_URL")
+chat_history = []
 
-csv.field_size_limit(sys.maxsize)
 
-def load_csv_files(folder_path):
-    docs = []
-    for file in os.listdir(folder_path):
-        if file.endswith(".csv"):
-            loader = CSVLoader(file_path=os.path.join(folder_path, file))
-            docs.extend(loader.load())
+class QueryModel(BaseModel):
+    query: str
 
-    return docs
 
-docs = load_csv_files("Data/")
+@app.post("/query")
+async def get_answer(query: QueryModel):
+    try:
+        chat_history=[]
+        chat_history.append({"role": "user", "content": query.query})
+        loader_component = pdfLoaderConstants()
 
-embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+        loader_component.setup_qdrant()
+        base_retriever = loader_component.vectorstore.as_retriever(search_kwargs={"k": 5})
 
-client = QdrantClient(url=qdrant_url, api_key=qdrant_api_key)
+        retriever_component = DataRetriever(base_retriever=base_retriever)
 
-if not client.collection_exists(collection_name=collection_name):
-    client.create_collection(
-        collection_name=collection_name,
-        vectors_config=VectorParams(size=384, distance=Distance.COSINE),
-    )
-vector_store = QdrantVectorStore(
-    embedding=embeddings,
-    collection_name=collection_name,
-    client=client
-)
-#vector_store.add_documents(docs)
+        retriever = retriever_component.setup_compression_retriever()
 
-print(docs[0].metadata)
+        docs = retriever.invoke(query.query)
+
+        for doc in docs:
+            print(doc.page_content)
+            print(doc.metadata)
+            print("------")
+
+        logger.info(f"Retrieved {len(docs)} documents for query: {query.query}")
+
+        response = ResponseGenerator()
+        final_answer = response.generate_response(query=query.query, docs=docs)
+        
+        chat_history.append({"role": "assistant", "content": final_answer})
+
+        print("\n=== Final Answer ===\n")
+        print(final_answer)
+
+        return {"answer": final_answer}
+
+    except Exception as e:
+        logger.error(f"Error in main pipeline: {e}")
+        return {"error": str(e)}
+
+if __name__ == "__main__":
+    uvicorn.run(app, host="localhost", port=8000)
